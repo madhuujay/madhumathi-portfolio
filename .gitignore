@@ -1,0 +1,34 @@
+# ---- OS files ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ---- Claude Code / local tooling ----
+.claude/
+.claude/settings.local.json
+
+# ---- Logs & temp ----
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+.cache/
+
+# ---- Dependencies (in case tooling is added later) ----
+node_modules/
